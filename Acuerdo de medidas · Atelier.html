@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Acuerdo de medidas · Atelier</title>
+<meta name="claude:search" content="Página de atelier de moda a medida donde la clienta lee las cláusulas del servicio de confección, llena sus datos y firma con el dedo o el mouse un acuerdo de medidas. Incluye cobro de reajuste si el cuerpo cambia. Parecido a un contrato digital para modistas y diseñadoras de vestidos.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6f1;--card:#fff;--ink:#2b2023;--muted:#7a6a6e;--wine:#7a2e45;--gold:#b8924f;--line:#e7dcd0;--ok:#2f6b4f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1618;--card:#271f22;--ink:#f3ebe6;--muted:#b3a3a7;--wine:#d98aa3;--gold:#d2ab68;--line:#3b2f33;--ok:#7fcfa2}}
+:root[data-theme="dark"]{--bg:#1c1618;--card:#271f22;--ink:#f3ebe6;--muted:#b3a3a7;--wine:#d98aa3;--gold:#d2ab68;--line:#3b2f33;--ok:#7fcfa2}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+header{text-align:center;padding:48px 20px 24px}
+.brand{font:600 14px Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h1{font:600 clamp(32px,7vw,48px)/1.1 "Cormorant Garamond",Georgia,serif;margin:10px 0 8px;color:var(--wine)}
+header p{max-width:520px;margin:0 auto;color:var(--muted)}
+main{max-width:720px;margin:0 auto;padding:0 16px 56px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:20px}
+h2{font:600 26px "Cormorant Garamond",Georgia,serif;margin:0 0 14px;color:var(--wine)}
+.cl{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.cl:first-of-type{border-top:0}
+.n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--wine);color:var(--card);display:grid;place-items:center;font-size:14px;font-weight:500}
+.cl h3{margin:0 0 2px;font-size:16px}.cl p{margin:0;color:var(--muted);font-size:15px}
+.hl{border-left:3px solid var(--gold);background:color-mix(in srgb,var(--gold) 12%,transparent);border-radius:0 10px 10px 0;padding:10px 14px;margin-top:8px;color:var(--ink)!important}
+label{display:block;font-size:14px;font-weight:500;margin:12px 0 4px}
+input[type=text],input[type=tel],input[type=date]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.grid{display:grid;gap:0 14px;grid-template-columns:1fr 1fr}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:15px}.chk input{margin-top:5px;width:18px;height:18px;accent-color:var(--wine)}
+canvas{width:100%;height:170px;border:1.5px dashed var(--gold);border-radius:12px;background:#fff;touch-action:none;display:block}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:13px;color:var(--muted)}
+button{font:500 16px Inter,sans-serif;border:0;border-radius:999px;padding:13px 26px;cursor:pointer}
+.main{background:var(--wine);color:var(--card);width:100%;margin-top:18px}.main:disabled{opacity:.4;cursor:not-allowed}
+.ghost{background:none;color:var(--wine);padding:4px 8px;font-size:13px}
+.sec{background:var(--bg);color:var(--wine);border:1px solid var(--wine);margin:6px 6px 0 0;padding:10px 20px}
+#done{display:none;text-align:center}#done img{max-width:260px;background:#fff;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+.ok{color:var(--ok);font:600 28px "Cormorant Garamond",Georgia,serif}
+.err{color:#c0392b;font-size:14px;min-height:20px;margin-top:8px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding-bottom:30px}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand" id="taller">Atelier · Nombre del taller</div>
+ <h1>Acuerdo de medidas y confección</h1>
+ <p>Lee con calma las condiciones del servicio. Al final puedes firmar desde tu celular o computador.</p>
+</header>
+<main>
+<section>
+ <h2>Condiciones del servicio</h2>
+ <div class="cl"><div class="n">1</div><div><h3>Toma de medidas</h3><p>Las medidas se toman el día de tu cita y quedan registradas con esa fecha. Son la base exacta con la que se diseña y confecciona tu prenda.</p></div></div>
+ <div class="cl"><div class="n">2</div><div><h3>Medidas vigentes solo si tu cuerpo no cambia</h3><p>Las medidas aplican mientras tu contextura se mantenga. Te comprometes a avisar cualquier cambio de peso, embarazo u otra variación corporal antes de la entrega.</p></div></div>
+ <div class="cl"><div class="n">3</div><div><h3>Reajuste por cambios en tus medidas</h3><p>Si en la prueba las medidas ya no coinciden con las registradas por un cambio en tu cuerpo, el trabajo de reajuste tiene un costo adicional.</p><p class="hl">Este cobro no es una falla de la confección: es el trabajo extra de rehacer o modificar la prenda. El valor se te informa antes de empezar.</p></div></div>
+ <div class="cl"><div class="n">4</div><div><h3>Pruebas y arreglos</h3><p>Incluye las pruebas acordadas. Si hay un error de confección respecto a las medidas registradas, el ajuste se hace sin costo.</p></div></div>
+ <div class="cl"><div class="n">5</div><div><h3>Anticipo y pagos</h3><p>El anticipo acordado reserva tu fecha y cubre materiales; no es reembolsable una vez iniciado el corte. El saldo se paga al entregar la prenda.</p></div></div>
+ <div class="cl"><div class="n">6</div><div><h3>Plazos de entrega</h3><p>La fecha de entrega se confirma al dejar el anticipo. Si faltas a pruebas o demoras cambios, la fecha puede moverse.</p></div></div>
+ <div class="cl"><div class="n">7</div><div><h3>Cancelación</h3><p>Si cancelas con la prenda ya en proceso, se cobra lo trabajado y los materiales usados.</p></div></div>
+</section>
+
+<section>
+ <h2>Tus datos y firma</h2>
+ <div class="grid">
+  <div><label for="nom">Nombre completo</label><input id="nom" type="text" autocomplete="name"></div>
+  <div><label for="doc">Documento de identidad</label><input id="doc" type="text" inputmode="numeric"></div>
+  <div><label for="tel">Teléfono</label><input id="tel" type="tel" autocomplete="tel"></div>
+  <div><label for="fec">Fecha de toma de medidas</label><input id="fec" type="date"></div>
+ </div>
+ <label for="pre">Prenda a confeccionar</label><input id="pre" type="text" placeholder="Ej: vestido de matrimonio, traje de grado…">
+ <div class="chk"><input id="ok" type="checkbox"><label for="ok" style="margin:0;font-weight:400">He leído y acepto las condiciones, en especial que un cambio en mis medidas genera un cobro por reajuste.</label></div>
+ <label style="margin-top:18px">Firma</label>
+ <canvas id="pad"></canvas>
+ <div class="row"><span>Firma con el dedo o el mouse</span><button class="ghost" id="clr" type="button">Borrar firma</button></div>
+ <div class="err" id="err"></div>
+ <button class="main" id="go" type="button">Firmar acuerdo</button>
+</section>
+
+<section id="done">
+ <div class="ok">Acuerdo firmado ✓</div>
+ <p id="sum" style="color:var(--muted)"></p>
+ <img id="sig" alt="Firma">
+ <div>
+  <button class="sec" id="cp" type="button">Copiar resumen</button>
+  <button class="sec" id="wa" type="button">Enviar por WhatsApp</button>
+ </div>
+ <p style="font-size:13px;color:var(--muted)">Te recomendamos guardar una captura de esta pantalla como comprobante.</p>
+</section>
+</main>
+<footer>© <span id="yr"></span> · Confección a medida</footer>
+<script>
+// Edita aquí el número de WhatsApp del taller (con código de país, sin +)
+var WHATSAPP="573000000000";
+var $=function(i){return document.getElementById(i)};
+$("yr").textContent=new Date().getFullYear();
+try{$("fec").valueAsDate=new Date()}catch(e){}
+var c=$("pad"),x=c.getContext("2d"),draw=false,has=false;
+function fit(){var r=c.getBoundingClientRect(),d=window.devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;x.scale(d,d);x.lineWidth=2.2;x.lineCap="round";x.strokeStyle="#2b2023";has=false}
+fit();
+function pt(e){var r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]}
+c.addEventListener("pointerdown",function(e){draw=true;c.setPointerCapture(e.pointerId);var p=pt(e);x.beginPath();x.moveTo(p[0],p[1])});
+c.addEventListener("pointermove",function(e){if(!draw)return;var p=pt(e);x.lineTo(p[0],p[1]);x.stroke();has=true});
+["pointerup","pointercancel"].forEach(function(n){c.addEventListener(n,function(){draw=false})});
+$("clr").onclick=function(){x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);fit()};
+var msg="";
+$("go").onclick=function(){
+ var n=$("nom").value.trim(),d=$("doc").value.trim(),p=$("pre").value.trim(),e=$("err");
+ if(!n||!d||!p){e.textContent="Completa tu nombre, documento y la prenda.";return}
+ if(!$("ok").checked){e.textContent="Debes aceptar las condiciones para continuar.";return}
+ if(!has){e.textContent="Falta tu firma.";return}
+ e.textContent="";
+ var f=$("fec").value,h=new Date().toLocaleString("es-CO");
+ msg="Acuerdo de medidas firmado\nCliente: "+n+"\nDocumento: "+d+"\nTeléfono: "+$("tel").value+"\nPrenda: "+p+"\nMedidas tomadas el: "+f+"\nFirmado el: "+h+"\nAcepto que un cambio en mis medidas genera un cobro por reajuste.";
+ $("sum").textContent=n+" · "+p+" · medidas del "+f;
+ $("sig").src=c.toDataURL("image/png");
+ $("done").style.display="block";$("done").scrollIntoView({behavior:"smooth"});
+};
+$("cp").onclick=function(){try{navigator.clipboard.writeText(msg);$("cp").textContent="¡Copiado!"}catch(e){$("cp").textContent="No se pudo copiar"}};
+$("wa").onclick=function(){window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),"_blank")};
+</script>
+</body>
+</html>
